@@ -20,7 +20,7 @@
 
 ###
 
-<h3 align="left">🛠️ Usage</h3>
+<h2 align="left">🛠️ Usage</h2>
 
 ###
 
