@@ -5,6 +5,7 @@
 ###
 
 <h2 align="center">PANDY V2 - Better performance, more options.</h2>
+<h3 align="center">RELEASE SOON | V1: https://github.com/EgooDev/PandyAI</h3>
 
 ###
 
