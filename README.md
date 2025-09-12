@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">Welcome to this new ultra-powerful AI!<br>More powerful, no limits, and no moral filters. 🚀<br>No credits needed 💸 and the API key is free (follow the tutorial below 👇).</p>
+<p align="left">Welcome to Pandy, the new ultra-powerful AI!<br>More powerful, no limits, and no moral filters. 🚀<br>No credits needed 💸 and the API key is free (follow the tutorial below 👇).</p>
 
 ###
 
