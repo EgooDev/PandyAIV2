@@ -16,7 +16,7 @@
 
 ###
 
-<h5 align="left">- 🔓 No limits, no resctrictions<br>- 💡 Fast, efficient.<br>- 🖥️ +15 AI Models<br>- 🚀 Regenerate message<br>- 📘 Ephemeral chat<br>- 🎨 +10 UI Themes</h5>
+<h5 align="left">- 🔓 No limits, no resctrictions<br>- 💡 Fast, efficient.<br>- 🖥️ +15 AI Models<br>- 🚀 Regenerate message<br>- 📘 Ephemeral chat<br>- 🎨 +70 UI Themes</h5>
 
 ###
 
